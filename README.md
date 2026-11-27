@@ -1,4 +1,4 @@
-# GraphCode Dashboard
+# FlowCraft Dashboard
 
 > **Graph Engineering, Simplified** — a web dashboard inspired by [GraphCode](https://github.com/scgopi/GraphCode) that lets you visually orchestrate multi-agent AI coding workflows on an interactive canvas.
 
@@ -28,7 +28,7 @@
 ## 🏗 Project Structure
 
 ```
-graphcode-dashboard/
+FlowCraft/
 ├── src/
 │   ├── components/
 │   │   ├── AgentNode.tsx        # Custom React Flow node

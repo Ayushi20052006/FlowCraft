@@ -26,7 +26,7 @@ export function Toolbar() {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = 'graphcode-graph.json'
+    a.download = 'flowcraft-graph.json'
     a.click()
     URL.revokeObjectURL(url)
   }
@@ -55,7 +55,7 @@ export function Toolbar() {
           <GitGraph size={15} className="text-white" />
         </div>
         <div>
-          <span className="text-white font-bold text-sm">GraphCode</span>
+          <span className="text-white font-bold text-sm">FlowCraft</span>
           <span className="text-slate-500 text-xs ml-1">dashboard</span>
         </div>
       </div>
